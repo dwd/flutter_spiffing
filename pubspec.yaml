@@ -16,7 +16,7 @@ dependencies:
   spiffing:
     git:
       url: https://github.com/dwd/spiffing-dart.git
-      ref: a883226
+      ref: 28b526e
 
 dev_dependencies:
   flutter_test:

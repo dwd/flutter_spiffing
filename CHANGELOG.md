@@ -1,5 +1,11 @@
 ## Unreleased
 
+* Bumped the pinned `spiffing-dart` git revision to pick up its port of
+  NATO STANAG 4774 improvements (new `CreationDateTime`/`ReviewDateTime`/
+  `OriginatorID`/`PrivacyMark` fields on `Label`/`Clearance`, case-insensitive
+  classification/category name lookups, and additional NATO XML
+  parsing/writing support). Purely additive on the `spiffing` side, so no
+  changes were needed in `flutter_spiffing`.
 * Bumped the pinned `spiffing-dart` git revision to pick up its internal
   migration to the `xml` package's `namespaceUri` API (and the accompanying
   `xml`/`test`/`lints` dependency bumps). No public API changes, so no
